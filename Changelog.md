@@ -1,3 +1,7 @@
+### Version 1.5.1
+- Updated the gwt module from GWTMaterialAddins -> GwtMaterialAddins
+- Bug fixes
+
 ### Version 1.5.0
 - New Addins added
  - Autcomplete
