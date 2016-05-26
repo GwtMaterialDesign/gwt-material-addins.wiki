@@ -1,6 +1,6 @@
 ### Version 1.5.1
 - Updated the gwt module from GWTMaterialAddins -> GwtMaterialAddins
-- Bug fixes
+- Bug <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">fixes</a>
 
 ### Version 1.5.0
 - New Addins added
