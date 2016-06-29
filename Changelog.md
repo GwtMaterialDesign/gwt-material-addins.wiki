@@ -1,3 +1,7 @@
+### Version 1.5.2
+- Bug <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.2">Fixes</a>
+- Fixed - FileUploader - Preview collection style.
+
 ### Version 1.5.1
 - Updated the gwt module from GWTMaterialAddins -> GwtMaterialAddins
 - Major loading issues have now been resolved to all addin widgets
