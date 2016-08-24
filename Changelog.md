@@ -1,3 +1,27 @@
+### Version 1.6.0
+- MaterialRating ([NEW](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#rating)) 
+	- the component used by the 5-star rating (Thanks to @gilberto-torrezan)
+- MaterialAvatar ([NEW](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#avatar))
+	- based from [jdenticon](https://jdenticon.com/) - a free js library for generating highly reognizable identicons 
+- Refactor
+	- Convert all private methods to protected to allow overriding of API
+- MaterialAutocomplete
+	- fixed setFocus(true) (Thanks to @jzaruba).
+- MaterialFileUploader
+	- fixed styles on upload preview collections.
+- Support for helper texts.
+- MaterialRichEditor
+	- support for pasteHTML (Thanks to @jyeakley).
+	- added blur, focus, keyup, keydown, paste and change events.
+	- added disableDragAndDrop() feature.
+- MaterialSplitPanel
+	- add ```thickness``` property (Thanks to @andersforsell).
+- MaterialTimePicker
+	- Fixed styles (Disabled state, horizontal and vertical spacing).
+	- Added support for icons
+- MaterialAutocomplete
+	- Fixed styles (Disabled state, horizontal and vertical spacing).
+
 ### Version 1.5.2
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.2">Fixes</a>
 - Fixed - FileUploader - Preview collection style.
