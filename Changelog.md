@@ -1,5 +1,5 @@
 ### Version 1.6.2
-- Fixed MaterialAutocomplete - Chip placeholder bug (Thanks @paulux84)
+- Fixed MaterialAutocomplete - Chip placeholder bug https://github.com/GwtMaterialDesign/gwt-material-addins/issues/143 (Thanks @paulux84) 
 
 ### Version 1.6.0
 - MaterialRating ([NEW](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#rating)) 
