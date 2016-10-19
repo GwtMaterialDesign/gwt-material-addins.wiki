@@ -1,3 +1,6 @@
+### Version 1.6.2
+- Fixed MaterialAutocomplete - Chip placeholder bug (Thanks @paulux84)
+
 ### Version 1.6.0
 - MaterialRating ([NEW](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#rating)) 
 	- the component used by the 5-star rating (Thanks to @gilberto-torrezan)
