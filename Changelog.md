@@ -1,3 +1,17 @@
+### Version 2.0-rc2
+- Bug Fixes [#61](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/61), [#153](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/153), [#156](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/156), 
+- Fixed MaterialWindow close and maximize icons preventing from click events
+- TimePicker 
+  - Fixed clear() method to reset active styles on label and timeInput
+  - Fixed issues on Placeholder preventing from opening.
+- Fixed issue on overflow scroll when overlay is opened.
+- Avatar - Fixed wrong js injection
+- File Uploader - Default options
+- JS Debug resources fixed
+- Implement time picker orientation detection.
+- DocViewer - Use https instead of http on Doc Viewer URL
+- Security update on setText() -> Convert to SafeHtml to disable XSS attacks
+
 ### Version 2.0-rc1
 #### Enhancement and Code Improvement / Cleanup
 - JSInterop support
