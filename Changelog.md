@@ -1,3 +1,29 @@
+### Version 2.0-rc3
+> Thanks @BenDol and other contributors
+
+- Fixed issues [#167](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/167)
+- MaterialComboBox
+  - Added method ``` closeOnSelect(boolean value) ```
+  - Improve the multiple option to display it as checkbox option
+  - Fixed https://github.com/GwtMaterialDesign/gwt-material-addins/issues/154
+- MaterialTree
+  - added method ``` deselectSelectedItem() ```
+- Supports Path Animator to be instantiated
+- Supports Scrollfire to be instantiated
+- Fixed - Autocomplete - Clear() does not remove active stylename on Placeholder
+- Fixed - configuration property named 'CssResource.legacy' warning
+- Major improvements to MaterialDnd & MaterialWindow.
+- Remove the DndHelper.
+- MaterialWindow 
+  - Make MaterialWindow padding apply to the content panel.
+  - Fix the MaterialWindow open animation.
+  - More fixes to MaterialWindow events.
+  - Resolve window overlays, now using static overlay.
+  - Fix window content add/remove operations.
+- Subheader 
+  - Fixed issue on new header actually scrolls up past the current header
+
+
 ### Version 2.0-rc2
 - Bug Fixes [#61](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/61), [#153](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/153), [#156](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/156), 
 - Fixed MaterialWindow close and maximize icons preventing from click events
