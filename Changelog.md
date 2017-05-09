@@ -1,3 +1,38 @@
+### Version 2.0-rc5> 
+#### Bug Fixes
+- #181 , #209 ,  #215 ,  #218 , #217 , #220
+- #225 , #223 , #228 , #230
+
+#### Transition Duration
+- Refactor all components to have a uniform and configurable transition duration property.
+  - MaterialCutOut
+  - MaterialIconMorph
+  - MaterialMasonry
+  - MaterialOverlay
+  - MaterialPathAnimator
+
+#### New Modules
+- Added GwtMaterialAddinsBasic & GwtMaterialAddinsBasicDebug
+
+#### Add Links to Material Design Specification
+- Provides link for brief information about each component.
+- Updated the Demo showcase to have links also refered to Material Design Specification.
+_(Demo Ongoing)_
+
+#### Added ```build()``` base method to MaterialWidget
+- A protected method to build the structure of any complex widget that can be overridden to perform a different behavior of this widget.
+
+#### Added ```initialize()``` base method to MaterialWidget
+- A protected method to initialize the component (JSInterop calls) to easily overridden when user wants to perform any other initialization.
+
+- [CheckList](https://docs.google.com/spreadsheets/d/1A5tbYgDsFaUe6fq0o9JccSRYWyRgVC1hWw5A-p-amSQ/edit?usp=sharing) - Spreadsheet for all the todo's and tests running on this API Change
+
+#### Getter for child widget
+- All children widgets of each complex component shall provide a getter for easy customization.
+
+#### Combobox 
+- Added new Property called setDropdownParent() - easily set the parent wherein the dropdown could be placed.
+
 ### Version 2.0-rc4
 > Thanks to @BenDol and @lukelast)
 
