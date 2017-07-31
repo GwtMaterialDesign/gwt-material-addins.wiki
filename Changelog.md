@@ -1,7 +1,7 @@
 ### Version 2.0-rc6
 
 - Bug Fixes
-  - #235, #114 (Thanks @axls ), #241, #243, #242, #240, #253.
+  - #235, #114 (Thanks @axls ), #241, #243, #242, #240, #253, #250 (Thanks @gkesic )
   - Fixed getValue() and setValue() methods on RichEditor.
   - Updated TreeItem to make use of recent build / initialize structure.
   - Fixed default building mechanism for MaterialTreeItem.
