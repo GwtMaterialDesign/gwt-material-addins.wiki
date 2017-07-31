@@ -1,3 +1,20 @@
+### Version 2.0-rc6
+
+- Bug Fixes
+  - #235, #114 (Thanks @axls ), #241, #243, #242, #240, #253.
+  - Fixed getValue() and setValue() methods on RichEditor.
+  - Updated TreeItem to make use of recent build / initialize structure.
+  - Fixed default building mechanism for MaterialTreeItem.
+  - Minor Style fixes for MaterialSideProfile addins.
+  - Fixed some padding issue on MaterialPopupMenu.
+  - Fixed License Headers.
+
+
+- New Features
+  - Initial delivery for MaterialEmptyState with custom initial styles.
+  - Added loading feature on MaterialEmptyState.
+  - Added tags functionality to MaterialComboBox.
+
 ### Version 2.0-rc5
 #### Bug Fixes
 - #181 , #209 ,  #215 ,  #218 , #217 , #220
