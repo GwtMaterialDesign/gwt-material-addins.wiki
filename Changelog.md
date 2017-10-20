@@ -1,12 +1,12 @@
 ### Version 2.0-rc7 
 
-### Reworked Test Framework
+#### Reworked Test Framework
 
 | Total Unit Tests | 1048 |
 | --- | --- |
 
 
-### New API's
+#### New API's
 | Addins | Method |
 | --- | --- |
 | MaterialCameraCapture | addOverlay(MaterialWidget), removeOverlay(MaterialWidget), clearOverlays() | 
@@ -19,11 +19,11 @@
 | Masonry | addLayoutCompleteHandler() , addRemoveCompleteHandler() |
 | Window | getDnd() ``` (MaterialDnd) ``` |
 
-### Bug Fixes
+#### Bug Fixes
 - #270 
 - MaterialComboBox -  Fixed tag support 
 
-### Enhancements
+#### Enhancements
 - Added processQueue and enqueueFile methods to MaterialFileUploader.
 - Added response text XMLHttpRequest wrapper.
 - Updated addin widgets to use HasValue where appropriate.
