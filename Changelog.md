@@ -1,3 +1,42 @@
+### Version 2.0-rc7 
+
+### Reworked Test Framework
+
+| Total Unit Tests | 1048 |
+| --- | --- |
+
+
+### New API's
+| Addins | Method |
+| --- | --- |
+| MaterialCameraCapture | addOverlay(MaterialWidget), removeOverlay(MaterialWidget), clearOverlays() | 
+| | setResolution(int width, int height) |
+| | setFacingMode(CameraFacingMode) |
+| Html5Camera | |
+| | JsHammer & JsVelocity |
+| Avatar | getHeight() ``` (int) ``` |
+| RichEditor | reset() |
+| Masonry | addLayoutCompleteHandler() , addRemoveCompleteHandler() |
+| Window | getDnd() ``` (MaterialDnd) ``` |
+
+### Bug Fixes
+- #270 
+- MaterialComboBox -  Fixed tag support 
+
+### Enhancements
+- Added processQueue and enqueueFile methods to MaterialFileUploader.
+- Added response text XMLHttpRequest wrapper.
+- Updated addin widgets to use HasValue where appropriate.
+- Implementation of HandlerRegistry for smart registration of event handlers.
+- Implement lazy load mixins.
+- Reworked all options setter / getter. And integrate default JsOptions.
+- Implement JsLoader interface for better loading mechanisms.
+- Remove all redundant tests classes instead implement shareable test resources from core test-jar.
+
+> Thanks @BenDol , @nemoo2580, @jzaruba 
+
+***
+
 ### Version 2.0-rc6
 
 - Bug Fixes
@@ -14,6 +53,8 @@
   - Initial delivery for MaterialEmptyState with custom initial styles.
   - Added loading feature on MaterialEmptyState.
   - Added tags functionality to MaterialComboBox.
+
+***
 
 ### Version 2.0-rc5
 #### Bug Fixes
@@ -50,6 +91,9 @@ _(Demo Ongoing)_
 #### Combobox 
 - Added new Property called setDropdownParent() - easily set the parent wherein the dropdown could be placed.
 
+
+***
+
 ### Version 2.0-rc4
 > Thanks to @BenDol and @lukelast)
 
@@ -69,6 +113,9 @@ _(Demo Ongoing)_
 - Fix autocompete bug preventing it from becoming active when value is added from code.
 - File Uploader - fully supports disabled feature
 - Fixed ComboBox non-multiple select box placeholder
+
+
+***
 
 ### Version 2.0-rc3
 > Thanks @BenDol and other contributors
@@ -96,6 +143,8 @@ _(Demo Ongoing)_
   - Fixed issue on new header actually scrolls up past the current header
 
 
+***
+
 ### Version 2.0-rc2
 - Bug Fixes [#61](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/61), [#153](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/153), [#156](https://github.com/GwtMaterialDesign/gwt-material-addins/issues/156), 
 - Fixed MaterialWindow close and maximize icons preventing from click events
@@ -109,6 +158,10 @@ _(Demo Ongoing)_
 - Implement time picker orientation detection.
 - DocViewer - Use https instead of http on Doc Viewer URL
 - Security update on setText() -> Convert to SafeHtml to disable XSS attacks
+
+
+***
+
 
 ### Version 2.0-rc1
 #### Enhancement and Code Improvement / Cleanup
@@ -165,8 +218,16 @@ FileUploader
 - Window
   - Changed openWindow(), closeWindow() -> open(), close().
 
+
+***
+
+
 ### Version 1.6.2
 - Fixed MaterialAutocomplete - Chip placeholder bug https://github.com/GwtMaterialDesign/gwt-material-addins/issues/143 (Thanks @paulux84) 
+
+
+***
+
 
 ### Version 1.6.0
 - MaterialRating ([NEW](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#rating)) 
@@ -192,9 +253,17 @@ FileUploader
 - MaterialAutocomplete
 	- Fixed styles (Disabled state, horizontal and vertical spacing).
 
+
+***
+
+
 ### Version 1.5.2
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.2">Fixes</a>
 - Fixed - FileUploader - Preview collection style.
+
+
+***
+
 
 ### Version 1.5.1
 - Updated the gwt module from GWTMaterialAddins -> GwtMaterialAddins
@@ -208,6 +277,10 @@ FileUploader
 - MaterialDnd
   - Added String selector for ```setIgnoreFrom``` function to MaterialDnd.
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">fixes</a>
+
+
+***
+
 
 ### Version 1.5.0
 - New Addins added
