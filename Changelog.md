@@ -1,3 +1,9 @@
+### Version 2.0.1
+- Fixed Bugs #278, #282, #291, #294, #296, #299, #300, #301, #302
+
+### Version 2.0
+- Upgrade GWT Version to 2.8.2
+
 ### Version 2.0-rc7 
 
 #### Reworked Test Framework
