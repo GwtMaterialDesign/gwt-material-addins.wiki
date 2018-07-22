@@ -1,3 +1,29 @@
+### Version 2.1
+- Addins (NEW)
+  - Carousel
+  - CircularProgress 
+  - CountUp
+  - Image Cropper
+  - Input Mask
+  - LiveStamp
+  - SignaturePad
+  - WebpImage
+- Incubator Widgets (Beta Widgets)
+  - Alert
+  - Async
+  - Language Selector
+  - Loading State
+  - Progress LinedBar
+  - Google
+    - Recaptcha
+    - Address Lookup
+  - Inline Search
+  - Timer (Infinite)
+  - Toggle
+
+- XBrowser Bug Fixes
+  - [See list](https://github.com/GwtMaterialDesign/gwt-material-addins/issues?q=is%3Aissue+is%3Aclosed+label%3Ax-browser-test)
+
 ### Version 2.0.1
 - Fixed Bugs #278, #282, #291, #294, #296, #299, #300, #301, #302
 
