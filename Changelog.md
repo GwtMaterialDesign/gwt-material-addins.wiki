@@ -1,3 +1,8 @@
+### Release 2.4.0
+* Migration to JQuery 3.5.1 and GWT 2.9
+* External Library Version Upgrade See all the upgrades here
+* Updated Select2 js to have the full version to be injected.
+
 ### Version 2.1
 - Addins (NEW)
   - Carousel
